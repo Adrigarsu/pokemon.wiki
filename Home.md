@@ -9,6 +9,5 @@ Based on [Rebuilding Pokémon with Object Oriented Programming](https://www.yout
 ## Contents
  
 - [[Roadmap]] — development phases and progress tracking
-- [[Design Decisions]] — why each abstraction exists
-- [[Class Diagram]] — UML overview of the domain model
+
 ---
